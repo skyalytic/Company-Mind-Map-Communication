@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+.rsbuild/
+
+# Environment & secrets
+.env
+.env.local
+.env.production
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Deploy scripts (含服务器密码)
+db/deploy.py
+db/deploy.sh
+db/setup_ssh.py
+db/server_setup.sh
+db/server_setup2.sh
+db/check_repo.sh
+db/find_mariadb.sh
+db/find_rpm.sh
+db/install_mariadb.sh
+db/songshang_mindmap_export.sql
+
+# Old build artifacts
+deploy_package/
+
+# Design assets (截图/参考图)
+assets/
+
+# CodeGraph
+.codegraph/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+output.log
+logs/
+
+# Archives
+*.zip
+*.gz
+*.tar
+*.rar
+*.iso
+*.dmg
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+*.webm
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Coverage
+coverage/
+*.lcov
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.turbo/
+.vercel/
+
+# Misc
+.pnp*
+.npm
+*.tmp
+*.temp
+.tmp/
+.temp/
